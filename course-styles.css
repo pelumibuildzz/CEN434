@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    overflow-x: hidden;
+}
+
+h1{
+    font-size: 36pt;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: center;
+}
+
+li::before{
+    content: "✓";
+    color: blue;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+
+h2{
+    font-size: 21pt;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    color: blue;
+    display: inline-block;
+}
+
+p{
+    font-size: 21pt;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: black;
+    margin-left: 50px;
+}
